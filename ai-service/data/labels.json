@@ -1,0 +1,32 @@
+{
+  "intents": [
+    "SEARCH_FOOD",
+    "COMPARE_PRICES",
+    "FIND_OFFERS",
+    "CHECK_AVAILABILITY",
+    "RECOMMEND_FOOD"
+  ],
+  "entity_types": [
+    "FOOD",
+    "RESTAURANT",
+    "BUDGET",
+    "PLATFORM",
+    "CARD",
+    "LOCATION"
+  ],
+  "bio_tags": [
+    "O",
+    "B-FOOD",
+    "I-FOOD",
+    "B-RESTAURANT",
+    "I-RESTAURANT",
+    "B-BUDGET",
+    "I-BUDGET",
+    "B-PLATFORM",
+    "I-PLATFORM",
+    "B-CARD",
+    "I-CARD",
+    "B-LOCATION",
+    "I-LOCATION"
+  ]
+}
