@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+tokenizers
+scikit-learn
+seqeval
+fastapi
+uvicorn
+pytest
