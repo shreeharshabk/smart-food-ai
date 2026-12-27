@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Training artifacts
+ai-service/checkpoints/
+ai-service/data/processed/
+
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
